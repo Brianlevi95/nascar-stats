@@ -1,0 +1,426 @@
+{
+  "checkedAt": "2026-12-22",
+  "timezone": "America/Chicago",
+  "events": [
+    {
+      "name": "42nd Tulsa Shootout",
+      "dates": "Dec 26, 2026 – Jan 2, 2027",
+      "description": "Six micro sprint divisions; 2,160 pre-entries as of Dec 21. Race counts and individual race times pending final check-in.",
+      "sourceUrl": "https://scmotorsportsmedia.com/2027-tulsa-shootout-daily-times-and-running-order/",
+      "officialUrl": "https://www.tulsashootout.com/",
+      "days": [
+        {
+          "date": "2026-12-26",
+          "title": "Team arrival",
+          "items": [
+            {
+              "time": "08:00 AM",
+              "activity": "Team parking"
+            },
+            {
+              "time": "12:00–7:00 PM",
+              "activity": "Registration"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Team arrival and tech",
+          "items": [
+            {
+              "time": "08:00 AM",
+              "activity": "Team parking"
+            },
+            {
+              "time": "12:00–7:00 PM",
+              "activity": "Registration"
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Restrictor tech"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Practice and Winged Outlaw heats",
+          "items": [
+            {
+              "time": "06:30 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "07:15–07:20 AM",
+              "activity": "Engine warmup"
+            },
+            {
+              "time": "08:00 AM",
+              "activity": "Practice: Stock Non-Wing → Non-Wing Outlaw → Restricted A-Class → Winged Outlaw → Junior Sprints → Winged A-Class"
+            },
+            {
+              "time": "06:30 PM",
+              "activity": "Winged Outlaw heat races (after track preparation)"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Heat races",
+          "items": [
+            {
+              "time": "06:30 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "07:15–07:20 AM",
+              "activity": "Engine warmup"
+            },
+            {
+              "time": "08:00 AM",
+              "activity": "Racing starts"
+            },
+            {
+              "time": "In order",
+              "activity": "Stock Non-Wing heats; Winged A-Class heats"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Heats and lower mains",
+          "items": [
+            {
+              "time": "06:30 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "07:15–07:20 AM",
+              "activity": "Engine warmup"
+            },
+            {
+              "time": "08:00 AM",
+              "activity": "Racing starts"
+            },
+            {
+              "time": "In order",
+              "activity": "Non-Wing Outlaw heats; Junior Sprints heats; Restricted A-Class heats; Winged Outlaw D-Mains; Winged Outlaw C-Mains"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Lower mains and qualifiers",
+          "items": [
+            {
+              "time": "07:00 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "08:15–08:20 AM",
+              "activity": "Engine warmup"
+            },
+            {
+              "time": "09:00 AM",
+              "activity": "Racing starts"
+            },
+            {
+              "time": "In order",
+              "activity": "Stock Non-Wing F, E, D, C-Mains; Stock Non-Wing qualifiers; Junior Sprints qualifiers; Non-Wing Outlaw qualifiers; Restricted A-Class qualifiers; Winged Outlaw qualifiers; Winged A-Class qualifiers"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Elimination races",
+          "items": [
+            {
+              "time": "07:00 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "08:15–08:20 AM",
+              "activity": "Engine warmup"
+            },
+            {
+              "time": "09:00 AM",
+              "activity": "Racing starts"
+            },
+            {
+              "time": "In order",
+              "activity": "Non-Wing Outlaw F, E, D, C-Mains; Junior Sprints C and B-Mains; Restricted A-Class C and B-Mains; Winged A-Class F, E, D, C-Mains"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "title": "Driller Day",
+          "items": [
+            {
+              "time": "07:30 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "09:15–09:20 AM",
+              "activity": "Engine warmup"
+            },
+            {
+              "time": "10:00 AM",
+              "activity": "B-Mains: Stock Non-Wing; Non-Wing Outlaw; Winged Outlaw; Winged A-Class"
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Opening ceremonies and Parade of States"
+            },
+            {
+              "time": "Following",
+              "activity": "LCQs: Stock Non-Wing; Junior Sprints; Non-Wing Outlaw; Restricted A-Class; Winged Outlaw; Winged A-Class"
+            },
+            {
+              "time": "Following",
+              "activity": "Championship features: Stock Non-Wing; Junior Sprints; Winged Outlaw; Restricted A-Class; Winged A-Class; Non-Wing Outlaw"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "41st Chili Bowl Nationals",
+      "dates": "Jan 8–16, 2027",
+      "description": "Dirt midgets. Five qualifying nights, Race of Champions on Monday, and Saturday championship races. Exact feature start times are not yet published.",
+      "sourceUrl": "https://www.floracing.com/articles/16501393-chili-bowl-nationals-2027-schedule-dates-how-to-watch",
+      "officialUrl": "https://www.chilibowl.com/",
+      "days": [
+        {
+          "date": "2027-01-08",
+          "title": "Team move-in",
+          "items": [
+            {
+              "time": "09:00 AM–09:00 PM",
+              "activity": "Team move-in"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "title": "Team arrival",
+          "items": [
+            {
+              "time": "10:00 AM",
+              "activity": "Building and pit pass booth open"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "title": "Practice",
+          "items": [
+            {
+              "time": "07:00 AM",
+              "activity": "Building and pit pass booth open; access secured"
+            },
+            {
+              "time": "09:00 AM",
+              "activity": "Practice begins"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-11",
+          "title": "2nd Opinion Auto Center qualifying",
+          "items": [
+            {
+              "time": "09:00 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Pit pass sales open"
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Building secured"
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Lineup draw"
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Driver briefing"
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Hot laps"
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Racing starts"
+            },
+            {
+              "time": "During program",
+              "activity": "Race of Champions (exact time pending)"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "title": "Warren CAT qualifying",
+          "items": [
+            {
+              "time": "09:00 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Pit pass sales open"
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Building secured"
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Lineup draw"
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Driver briefing"
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Hot laps"
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Racing starts"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-13",
+          "title": "York Plumbing qualifying",
+          "items": [
+            {
+              "time": "09:00 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Pit pass sales open"
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Building secured"
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Lineup draw"
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Driver briefing"
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Hot laps"
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Racing starts"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "title": "Hasty Bake qualifying",
+          "items": [
+            {
+              "time": "09:00 AM",
+              "activity": "Doors open"
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Pit pass sales open"
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Building secured"
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Lineup draw"
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Driver briefing"
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Hot laps"
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Racing starts"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-15",
+          "title": "Hard Rock Casino Tulsa qualifying",
+          "items": [
+            {
+              "time": "09:00 AM",
+              "activity": "Building secured; pit pass sales open"
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Lineup draw"
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Driver briefing"
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Hot laps"
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Racing starts"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-16",
+          "title": "Championship Saturday",
+          "items": [
+            {
+              "time": "08:00 AM",
+              "activity": "Building secured; pit gate and pass sales open"
+            },
+            {
+              "time": "08:00 AM",
+              "activity": "Racers for Christ service"
+            },
+            {
+              "time": "09:00 AM",
+              "activity": "Feature hot laps"
+            },
+            {
+              "time": "Throughout day",
+              "activity": "Alphabet Soup elimination races"
+            },
+            {
+              "time": "06:30 PM",
+              "activity": "Opening ceremonies"
+            },
+            {
+              "time": "Evening",
+              "activity": "Remaining finals and championship A-Main (exact time pending)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
